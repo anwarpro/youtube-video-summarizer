@@ -4,3 +4,4 @@ openai
 requests
 youtube-transcript-api
 google-generativeai
+python-dotenv

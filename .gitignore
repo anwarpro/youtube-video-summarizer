@@ -89,4 +89,5 @@ coverage/
 .eslintcache
 
 # Optional REPL history
-.node_repl_history 
+.node_repl_history
+youtube_summary.html
