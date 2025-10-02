@@ -1,1 +1,6 @@
-pocketflow>=0.0.1
+PyYAML
+pocketflow
+openai
+requests
+youtube-transcript-api
+google-generativeai
